@@ -16,3 +16,4 @@ A FES foi fundada - e atualmente é administrada - pelo Diretor-Geral, Ygor Mate
 > * Ygor Mateiro, **Diretor-Geral da AdSP**;
 > * Ygor Mateiro, **Diretor da Sinopédia Portuguesa**;
 > * Jaqueline B. dos Santos, **Diretora da Sinopédia Inglesa**;
+> * André Cavalcanti, **Administrador dos Assuntos Extra-wiki da Sinopédia**. (Youtube, Twitter, etc.)
