@@ -1,1 +1,1 @@
-Welcome to the fes-estrutura wiki!
+Esta Wiki é privada e restringida a o espaço de organização da FES. Ela está sob administração da AdSP.
